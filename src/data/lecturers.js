@@ -1,9 +1,21 @@
+// Импортируем фотографии из папки assets/lecturers
+import photo1 from '../assets/lecturers/lecturer-1.png';
+import photo2 from '../assets/lecturers/lecturer-2.png';
+import photo3 from '../assets/lecturers/lecturer-3.png';
+import photo4 from '../assets/lecturers/lecturer-4.png';
+import photo5 from '../assets/lecturers/lecturer-5.png';
+import photo6 from '../assets/lecturers/lecturer-6.png';
+import photo7 from '../assets/lecturers/lecturer-7.png';
+import photo8 from '../assets/lecturers/lecturer-8.png';
+import photo9 from '../assets/lecturers/lecturer-9.png';
+import photo10 from '../assets/lecturers/lecturer-10.png';
+
 export const lecturers = [
   {
     id: 1,
     name: "Петров Дмитрий Сергеевич",
     gender: "male",
-    photo: "/images/petrov.jpg",
+    photo: photo1, // Привязываем картинку
     education: "МФТИ, прикладная математика и информатика (2012)",
     experience: 12,
     degree: "кандидат технических наук",
@@ -64,7 +76,7 @@ export const lecturers = [
     id: 2,
     name: "Соколов Андрей Владимирович",
     gender: "male",
-    photo: "/images/sokolov.jpg",
+    photo: photo2, // Привязываем картинку
     education: "МГУ, биохимия (2010)",
     experience: 14,
     degree: "доктор биологических наук",
@@ -125,7 +137,7 @@ export const lecturers = [
     id: 3,
     name: "Николаев Игорь Петрович",
     gender: "male",
-    photo: "/images/nikolaev.jpg",
+    photo: photo3, // Привязываем картинку
     education: "ВШЭ, экономика (2015)",
     experience: 9,
     degree: "кандидат экономических наук",
@@ -186,7 +198,7 @@ export const lecturers = [
     id: 4,
     name: "Фёдоров Алексей Михайлович",
     gender: "male",
-    photo: "/images/fedorov.jpg",
+    photo: photo4, // Привязываем картинку
     education: "СПбГАСУ, архитектура (2008)",
     experience: 16,
     degree: "нет",
@@ -247,7 +259,7 @@ export const lecturers = [
     id: 5,
     name: "Лебедев Константин Андреевич",
     gender: "male",
-    photo: "/images/lebedev.jpg",
+    photo: photo5, // Привязываем картинку
     education: "МФТИ, физика (2013)",
     experience: 11,
     degree: "кандидат физико-математических наук",
@@ -308,7 +320,7 @@ export const lecturers = [
     id: 6,
     name: "Смирнова Елена Викторовна",
     gender: "female",
-    photo: "/images/smirnova.jpg",
+    photo: photo6, // Привязываем картинку
     education: "МГУ, филология (2011)",
     experience: 13,
     degree: "кандидат филологических наук",
@@ -369,7 +381,7 @@ export const lecturers = [
     id: 7,
     name: "Васильева Ольга Дмитриевна",
     gender: "female",
-    photo: "/images/vasileva.jpg",
+    photo: photo7, // Привязываем картинку
     education: "ВШЭ, дизайн (2016)",
     experience: 8,
     degree: "нет",
@@ -430,7 +442,7 @@ export const lecturers = [
     id: 8,
     name: "Морозова Анна Павловна",
     gender: "female",
-    photo: "/images/morozova.jpg",
+    photo: photo8, // Привязываем картинку
     education: "МГУ, психология (2014)",
     experience: 10,
     degree: "кандидат психологических наук",
@@ -491,7 +503,7 @@ export const lecturers = [
     id: 9,
     name: "Козлова Ирина Николаевна",
     gender: "female",
-    photo: "/images/kozlova.jpg",
+    photo: photo9, // Привязываем картинку
     education: "МФТИ, прикладная математика (2017)",
     experience: 7,
     degree: "нет",
@@ -552,7 +564,7 @@ export const lecturers = [
     id: 10,
     name: "Тихонова Мария Сергеевна",
     gender: "female",
-    photo: "/images/tihonova.jpg",
+    photo: photo10, // Привязываем картинку
     education: "МГИМО, международные отношения (2012)",
     experience: 12,
     degree: "кандидат политических наук",
