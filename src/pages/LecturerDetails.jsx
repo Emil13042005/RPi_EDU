@@ -1,4 +1,5 @@
 import styles from './LecturerDetails.module.css';
+import EnrollButton from '../components/EnrollButton'; // Импорт нашей кнопки
 
 export default function LecturerDetails({ lecturer, onBack }) {
   // Если лектор не передан, ничего не рендерим
@@ -46,6 +47,11 @@ export default function LecturerDetails({ lecturer, onBack }) {
             <li key={index} className={styles.tariffItem}>{tariff}</li>
           ))}
         </ul>
+
+        {/* Кнопка записи с анимацией */}
+        <div style={{ marginTop: '30px' }}>
+          <EnrollButton />
+        </div>
       </div>
     </div>
   );

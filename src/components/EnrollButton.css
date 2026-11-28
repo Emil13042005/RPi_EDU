@@ -1,0 +1,41 @@
+.enroll-btn {
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background-color: #007bff; /* Синий цвет */
+  color: white;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 220px;
+}
+
+.enroll-btn:hover:not(:disabled) {
+  background-color: #0056b3;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 123, 255, 0.3);
+}
+
+/* Состояние загрузки */
+.enroll-btn.loading {
+  background-color: #6c757d;
+  cursor: wait;
+}
+
+/* Состояние успеха + Анимация */
+.enroll-btn.success {
+  background-color: #28a745; /* Зеленый цвет */
+  cursor: default;
+  animation: popIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+}
+
+/* Сама анимация (пружинка) */
+@keyframes popIn {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
